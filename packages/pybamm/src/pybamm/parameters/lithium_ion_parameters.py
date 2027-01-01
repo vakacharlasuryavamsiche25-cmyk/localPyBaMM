@@ -419,7 +419,7 @@ class ParticleLithiumIonParameters(BaseParameters):
         self.c_ec_0 = pybamm.Parameter(
             f"{pref}EC initial concentration in electrolyte [mol.m-3]"
         )
-        self.D_ec = pybamm.Parameter(f"{pref}EC diffusivity [m2.s-1]")
+        # self.D_ec = pybamm.Parameter(f"{pref}EC diffusivity [m2.s-1]")
         self.k_sei = pybamm.Parameter(f"{pref}SEI kinetic rate constant [m.s-1]")
 
         # Lithium plating parameters
@@ -637,7 +637,18 @@ class ParticleLithiumIonParameters(BaseParameters):
             f"{self.phase_prefactor}{Domain} particle {lithiation}diffusivity [m2.s-1]",
             inputs,
         )
-
+    def D_ec(self, T):
+        """
+        EC solvent diffusivity in the electrolyte [m2.s-1] for SEI growth- EC reaction limited formation
+        """
+        pref = self.phase_prefactor
+        
+        # Domain = self.domain.capitalize()
+        inputs = {"Temperature [K]": T}
+        return pybamm.FunctionParameter(
+            f"{pref}EC diffusivity [m2.s-1]", inputs,
+        )
+        
     def j0(self, c_e, c_s_surf, T, lithiation=None):
         """Dimensional exchange-current density [A.m-2]"""
         tol = pybamm.settings.tolerances["j0__c_e"]
