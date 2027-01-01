@@ -1,0 +1,13 @@
+Protocol,Temperature,Model,Status,File
+Expt 2,10,SPMe,failed: SolverError,c:\Users\Surya Vamsi v\Desktop\my-pybamm\wip/compareData_protocols_graphite_v2\Expt2_10degC_SPMe.csv
+Expt 2,25,SPMe,ok,c:\Users\Surya Vamsi v\Desktop\my-pybamm\wip/compareData_protocols_graphite_v2\Expt2_25degC_SPMe.csv
+Expt 2,40,SPMe,ok,c:\Users\Surya Vamsi v\Desktop\my-pybamm\wip/compareData_protocols_graphite_v2\Expt2_40degC_SPMe.csv
+Expt 3,10,SPMe,failed: SolverError,c:\Users\Surya Vamsi v\Desktop\my-pybamm\wip/compareData_protocols_graphite_v2\Expt3_10degC_SPMe.csv
+Expt 3,25,SPMe,ok,c:\Users\Surya Vamsi v\Desktop\my-pybamm\wip/compareData_protocols_graphite_v2\Expt3_25degC_SPMe.csv
+Expt 3,40,SPMe,ok,c:\Users\Surya Vamsi v\Desktop\my-pybamm\wip/compareData_protocols_graphite_v2\Expt3_40degC_SPMe.csv
+Expt 4,10,SPMe,drive-cycle file not found: c:\Users\Surya Vamsi v\Desktop\my-pybamm\wip/WLTP_drive_cycle.csv,c:\Users\Surya Vamsi v\Desktop\my-pybamm\wip/compareData_protocols_graphite_v2\Expt4_10degC_SPMe.csv
+Expt 4,25,SPMe,drive-cycle file not found: c:\Users\Surya Vamsi v\Desktop\my-pybamm\wip/WLTP_drive_cycle.csv,c:\Users\Surya Vamsi v\Desktop\my-pybamm\wip/compareData_protocols_graphite_v2\Expt4_25degC_SPMe.csv
+Expt 4,40,SPMe,drive-cycle file not found: c:\Users\Surya Vamsi v\Desktop\my-pybamm\wip/WLTP_drive_cycle.csv,c:\Users\Surya Vamsi v\Desktop\my-pybamm\wip/compareData_protocols_graphite_v2\Expt4_40degC_SPMe.csv
+Expt 5,10,SPMe,failed: SolverError,c:\Users\Surya Vamsi v\Desktop\my-pybamm\wip/compareData_protocols_graphite_v2\Expt5_10degC_SPMe.csv
+Expt 5,25,SPMe,ok,c:\Users\Surya Vamsi v\Desktop\my-pybamm\wip/compareData_protocols_graphite_v2\Expt5_25degC_SPMe.csv
+Expt 5,40,SPMe,ok,c:\Users\Surya Vamsi v\Desktop\my-pybamm\wip/compareData_protocols_graphite_v2\Expt5_40degC_SPMe.csv
