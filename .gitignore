@@ -6,7 +6,6 @@
 /local/
 *.DS_Store
 *.mat
-*.csv
 *.hidden
 *.pkl
 # The shared agent config and its hooks are tracked; everything else under
